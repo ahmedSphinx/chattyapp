@@ -1,0 +1,97 @@
+{
+  "project_info": {
+    "project_number": "207669780494",
+    "project_id": "chatapp-fed7a",
+    "storage_bucket": "chatapp-fed7a.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:207669780494:android:2399040e3638b732959c5f",
+        "android_client_info": {
+          "package_name": "com.company.chattyapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "207669780494-rgif2ug5na5c7nrs21adj0jpnll491jv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVesJWiGcLAM0qrbqZzqVM9Pjuov_2WHY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "207669780494-rgif2ug5na5c7nrs21adj0jpnll491jv.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:207669780494:android:194b7d00af8854c6959c5f",
+        "android_client_info": {
+          "package_name": "com.example.chatting_forfun"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "207669780494-rgif2ug5na5c7nrs21adj0jpnll491jv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVesJWiGcLAM0qrbqZzqVM9Pjuov_2WHY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "207669780494-rgif2ug5na5c7nrs21adj0jpnll491jv.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:207669780494:android:5ff0ebe10f9dcdfb959c5f",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_2"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "207669780494-rgif2ug5na5c7nrs21adj0jpnll491jv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVesJWiGcLAM0qrbqZzqVM9Pjuov_2WHY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "207669780494-rgif2ug5na5c7nrs21adj0jpnll491jv.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
